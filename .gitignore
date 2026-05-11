@@ -1,0 +1,30 @@
+# STM32 build artifacts
+MDK-ARM/RAM/
+MDK-ARM/FLASH/
+MDK-ARM/*.dep
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/*.scr
+MDK-ARM/*.lnp
+MDK-ARM/*.sct
+MDK-ARM/*.crf
+MDK-ARM/*.d
+MDK-ARM/*.o
+MDK-ARM/*.axf
+MDK-ARM/*.htm
+MDK-ARM/*.map
+MDK-ARM/*.build_log.htm
+**/Debug/
+**/Release/
+*.hex
+*.bin
+*.elf
+*.o
+*.d
+*.crf
+*.dep
+# IDE files
+*.uvguix.*
+*.uvoptx
+.DS_Store
+Thumbs.db
